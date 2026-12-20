@@ -9,9 +9,19 @@ Freelance designer and web developer focused on modern web technologies, thought
 
 ## Featured Project
 
-### [Blackbyrd3D](https://github.com/JonasPedrotti/Blackbyrd3D)
-
-A 3D design and visualization application built with AI-assisted development. Designed, directed, and tested by me, and actively used in my professional work.
+<table>
+  <tr>
+    <td width="100" align="center">
+      <a href="https://github.com/JonasPedrotti/Blackbyrd3D">
+        <img src="https://raw.githubusercontent.com/JonasPedrotti/Blackbyrd3D/main/assets/logo-256.png" width="80" alt="Blackbyrd3D Logo">
+      </a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/JonasPedrotti/Blackbyrd3D">Blackbyrd3D</a></h3>
+      A 3D design and visualization application built with AI-assisted development. Designed, directed, and tested by me, and actively used in my professional work.
+    </td>
+  </tr>
+</table>
 
 ## Tech Stack
 
