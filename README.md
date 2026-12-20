@@ -2,9 +2,16 @@
 
 # DESIGN & MANUFACTURING
 
-Freelance designer and web developer with a passion for modern web technologies and clean code.
 
-Visit my website [jonas-pedrotti.com](https://jonas-pedrotti.com/en/)
+Freelance designer and web developer focused on modern web technologies, thoughtful design, and clean code.
+
+[**jonas-pedrotti.com**](https://jonas-pedrotti.com/en/)
+
+## Featured Project
+
+### [Blackbyrd3D](https://github.com/JonasPedrotti/Blackbyrd3D)
+
+A 3D design and visualization application built with AI-assisted development. Designed, directed, and tested by me, and actively used in my professional work.
 
 ## Tech Stack
 
@@ -14,24 +21,13 @@ Visit my website [jonas-pedrotti.com](https://jonas-pedrotti.com/en/)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white)
 
-## Webdesign Examples
+## Web Design Examples
 
-- [Despite The Scars](https://www.despitethescars.com)
-- [Edelansitz Zimmerlehen](https://www.zimmerlehen.com)
-- [Felix Rier](https://www.felixrier.com)
-- [SIUS Brewing](https://siusbrewing.com)
-- [Hofer Market](https://www.hofermarket.it)
-- [Unterstandroa](https://www.unterstandroa.it)
-- [Jamicos](https://www.jamicos.at)
-- [Alan Clara](https://www.alanclara.com)
-- [lebe’stays](https://lebe-stays.com)
+[Despite The Scars](https://www.despitethescars.com) · [Zimmerlehen](https://www.zimmerlehen.com) · [Felix Rier](https://www.felixrier.com) · [SIUS Brewing](https://siusbrewing.com) · [Hofer Market](https://www.hofermarket.it) · [Unterstandroa](https://www.unterstandroa.it) · [Jamicos](https://www.jamicos.at) · [Alan Clara](https://www.alanclara.com) · [lebe’stays](https://lebe-stays.com)
 
-
-## Links
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonas-pedrotti)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jonaspedrotti)
 
-## Contact
-
-Reach me via my [Website](https://jonas-pedrotti.com/en/contact/)
+[Website & Contact](https://jonas-pedrotti.com/en/contact/)
